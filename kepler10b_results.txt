@@ -1,0 +1,3 @@
+Transit Depth: 0.0008
+Planet Radius: 21561 km
+Orbital Period: 0.8375 days
